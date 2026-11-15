@@ -9,36 +9,72 @@
 <body>
 
     <header>
-        <h1>yung</h1>
-        <p class="tagline">BCA Student | Aspiring Java Full Stack Developer</p>
+        <div class="logo">vikas</div>
         <nav>
             <a href="#about">About</a>
             <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
             <a href="#goals">Goals</a>
-            <a href="#interests">Interests</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
 
     <main>
 
+        <section class="hero">
+            <h1>Aspiring Java Full Stack Developer</h1>
+            <p>BCA student from Haryana, building things step by step.</p>
+            <a href="#skills" class="btn btn-dark">View skills</a>
+            <a href="#goals" class="btn btn-outline">My goals</a>
+        </section>
+
         <section id="about">
-            <h2>About Me</h2>
+            <h2>About me</h2>
             <p>
-                I am a first-year BCA student from Haryana, India, with a strong interest in
-                software development. I am currently learning <span class="highlight">HTML and CSS</span>,
-                and I am building my skills step by step towards becoming a Java Full Stack Developer.
-                I enjoy solving problems, learning new technologies, and turning ideas into working projects.
+                I am a first-year BCA student with a strong interest in software development.
+                I am currently learning <span class="highlight">HTML and CSS</span>,
+                and I am working towards becoming a Java Full Stack Developer.
+                I enjoy solving problems and turning ideas into working projects.
             </p>
         </section>
 
         <section id="skills">
             <h2>Skills</h2>
-            <div class="container">
-                <div class="mini">HTML</div>
-                <div class="mini">CSS</div>
-                <div class="mini">Flexbox</div>
+            <div class="chips">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">Flexbox</span>
+                <span class="chip">Git</span>
             </div>
-            <p class="learning">Currently learning: JavaScript, Java, SQL, Git</p>
+            <p class="learning">Currently learning: JavaScript, Java, SQL</p>
+        </section>
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="projects">
+        
+                <div class="project">
+                    <h3>Personal Portfolio</h3>
+                    <p>A responsive portfolio website with a clean layout, built from scratch and hosted for free.</p>
+                    <div class="tags">
+                        <span class="chip">HTML</span>
+                        <span class="chip">CSS</span>
+                        <span class="chip">Flexbox</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://vikas010715.github.io/portfolio/">Live site</a>
+                        <a href="https://github.com/vikas010715/portfolio">Code</a>
+                    </div>
+                </div>
+        
+                <div class="project">
+                    <h3>Next project</h3>
+                    <p>A Java console application is coming soon, followed by a full stack project.</p>
+                    <div class="tags">
+                        <span class="chip">Java</span>
+                    </div>
+                </div>
+        
+            </div>
         </section>
 
         <section id="goals">
@@ -52,9 +88,17 @@
 
         <section id="interests">
             <h2>Interests</h2>
-            <div class="container">
-                <div class="mini interest">Cooking</div>
-                <div class="mini interest">Music</div>
+            <div class="chips">
+                <span class="chip">Cooking</span>
+                <span class="chip">Music</span>
+            </div>
+        </section>
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Want to connect? Reach out through any of these.</p>
+            <div class="contact-links">
+                <a href="mailto:vikas010715@gmail.com" class="btn btn-dark">Email me</a>
+                <a href="https://github.com/vikas010715" class="btn btn-outline">GitHub</a>
             </div>
         </section>
 
