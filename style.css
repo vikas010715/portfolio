@@ -1,9 +1,23 @@
+:root {
+    --bg: #E8D6C7;
+    --surface: #F3E8DE;
+    --text: #2C170D;
+    --muted: #6b4f40;
+    --accent: #4A1010;
+    --line: #c9b3a2;
+}
+
 body {
-    background-color: #f6f5f0;
-    color: #1c1c1c;
+    background-color: var(--bg);
+    color: var(--text);
     margin: 0;
     font-family: Arial, sans-serif;
     line-height: 1.6;
+}
+
+h1, h2, h3, .logo {
+    font-family: 'Playfair Display', Georgia, serif;
+    font-weight: 400;
 }
 
 header {
@@ -16,58 +30,74 @@ header {
 }
 
 .logo {
-    font-size: 22px;
-    font-weight: bold;
+    font-size: 26px;
 }
 
 nav {
     display: flex;
     gap: 24px;
+    font-size: 14px;
 }
 
 nav a {
-    color: #5f6b61;
+    color: var(--text);
     text-decoration: none;
 }
 
 nav a:hover {
-    color: #1c1c1c;
+    color: var(--accent);
+    text-decoration: underline;
 }
 
 .hero {
     padding: 80px 40px;
 }
 
+.eyebrow {
+    font-size: 12px;
+    letter-spacing: 3px;
+    color: var(--accent);
+    margin: 0 0 16px;
+}
+
 .hero h1 {
-    font-size: 48px;
-    line-height: 1.15;
+    font-size: 56px;
+    line-height: 1.1;
     margin: 0 0 16px;
     max-width: 700px;
 }
 
 .hero p {
-    color: #5f6b61;
-    font-size: 20px;
+    color: var(--muted);
+    font-size: 18px;
     margin-bottom: 28px;
+}
+
+.hero .eyebrow {
+    font-size: 12px;
+    color: var(--accent);
+    margin-bottom: 16px;
 }
 
 .btn {
     display: inline-block;
-    padding: 12px 24px;
+    padding: 12px 26px;
     border-radius: 999px;
     text-decoration: none;
     font-weight: bold;
+    font-size: 14px;
     margin-right: 10px;
+    margin-bottom: 10px;
 }
 
 .btn-dark {
-    background-color: #1c1c1c;
-    color: #f6f5f0;
+    background-color: var(--accent);
+    color: var(--bg);
 }
 
 .btn-outline {
-    border: 1px solid #c9ccc2;
-    color: #1c1c1c;
+    border: 1px solid var(--text);
+    color: var(--text);
 }
 
 section {
@@ -76,12 +106,12 @@ section {
 }
 
 h2 {
-    font-size: 28px;
+    font-size: 32px;
     margin: 0 0 16px;
 }
 
 p {
-    font-size: 18px;
+    font-size: 17px;
 }
 
 .chips {
@@ -91,15 +121,16 @@ p {
 }
 
 .chip {
-    background-color: #dfe8dc;
-    color: #2f4a36;
-    padding: 10px 20px;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    padding: 8px 18px;
     border-radius: 999px;
+    font-size: 14px;
     font-weight: bold;
 }
 
 .learning {
-    color: #5f6b61;
+    color: var(--muted);
     margin-top: 20px;
 }
 
@@ -108,28 +139,86 @@ ul {
 }
 
 li {
-    font-size: 18px;
+    font-size: 17px;
     margin-bottom: 10px;
 }
 
 .highlight {
-    background-color: #dfe8dc;
-    color: #2f4a36;
-    padding: 0 6px;
-    border-radius: 4px;
+    color: var(--accent);
     font-weight: bold;
 }
 
+.projects {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project {
+    flex: 1 1 280px;
+    background-color: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.project h3 {
+    margin: 0 0 8px;
+    font-size: 24px;
+}
+
+.project p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 16px 0 20px;
+}
+
+.tags .chip {
+    padding: 4px 12px;
+    font-size: 13px;
+}
+
+.project-links {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.project-links a {
+    padding: 8px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.project-links a:first-child {
+    background-color: var(--accent);
+    color: var(--bg);
+}
+
+.contact-links {
+    margin-top: 16px;
+}
+
 footer {
-    border-top: 1px solid #c9ccc2;
+    border-top: 1px solid var(--line);
     margin-top: 40px;
     padding: 20px;
     text-align: center;
 }
 
 footer p {
-    color: #5f6b61;
-    font-size: 16px;
+    color: var(--text);
+    font-size: 15px;
     margin: 0;
 }
 
@@ -143,7 +232,7 @@ footer p {
     }
 
     .hero h1 {
-        font-size: 32px;
+        font-size: 36px;
     }
 
     section {
